@@ -26,26 +26,3 @@
 * **TTS / STT**: Browser Web Speech API (`SpeechRecognition` & `SpeechSynthesis`).
 
 ---
-
-## 🚀 Getting Started
-
-### 1. Prerequisites
-Ensure you have **PHP** installed (normally bundled with XAMPP or standalone).
-
-### 2. Running Locally
-Start the PHP server from the `UI` directory:
-```bash
-php -S localhost:5000
-```
-Open **[http://localhost:5000](http://localhost:5000)** in your browser.
-
----
-
-## 🎤 Demo Voice Commands to Try:
-Click the microphone icon on the bottom right and say:
-* `"Abhi irukkan"` *(Marks Abhi Kumar present)*
-* `"Aarav absent"` *(Marks Aarav Sharma absent)*
-* `"add student Rachel"` *(Enrolls a student to LKG)*
-* `"create a task for Ramesh to mop the dining area"` *(Assigns a task to Ramesh)*
-* `"mark clean the washroom done"` *(Instantly completes washroom task)*
-* `"go to students"` / `"open tasks"` *(Navigates views)*
